@@ -1,2 +1,8 @@
 # Demo---pixiJS
-Repositorio creado para explorar PixiJS, una librería de JavaScript que permite hacer gráficos 2D y animaciones en la web. Aquí se podrá experimentar con ejemplos simples para entender cómo funciona y cómo aplicarlo en proyectos creativos
+PixiJS es una biblioteca de JavaScript que se usa para trabajar con gráficos en 2D en la web. Lo que hace es que podamos crear animaciones o elementos interactivos de una forma rápida, porque aprovecha WebGL. Y si el navegador no soporta WebGL, entonces usa canvas como respaldo. con PixiJS podemos hacer cosas como mostrar imágenes, aplicar filtros, mover objetos o incluso animar personajes con pocas líneas de código.
+
+¿Qué problemas resuelve?
+Básicamente, evita que tengamos que lidiar con el código difícil de los gráficos y nos da una forma sencilla de hacer animaciones que corran de manera fluida en el navegador.
+
+¿En qué proyectos se usa?
+Se usa mucho en videojuegos 2D, en páginas web con animaciones interactivas, en visualizaciones de datos con efectos, y en general en proyectos creativos que necesitan gráficos bonitos y rápidos.
